@@ -1,0 +1,15 @@
+{
+  "name": "darna-rooms",
+  "version": "0.12.0",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "server": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "socket.io": "4.8.4"
+  }
+}

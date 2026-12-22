@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: darna-rooms
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev --no-audit
+    startCommand: npm run server
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: HOST
+        value: "0.0.0.0"
+      - key: MAX_ROOMS
+        value: "100"
+      - key: IDLE_MINUTES
+        value: "45"
+      - key: MAX_CONNECTIONS
+        value: "650"
